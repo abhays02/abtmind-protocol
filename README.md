@@ -22,4 +22,4 @@ An open folder protocol for shared human + multi-AI memory. One structured folde
 - `templates/HANDOFF.md` — AI-to-AI handoff message
 
 ## Status
-v0.3 — early, evolving nightly. Part of the Kivo/Pai open-source line. License: Apache-2.0.
+v0.4 — early, evolving nightly. Part of the Kivo/Pai open-source line. License: Apache-2.0.
