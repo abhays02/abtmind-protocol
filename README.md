@@ -23,3 +23,9 @@ An open folder protocol for shared human + multi-AI memory. One structured folde
 
 ## Status
 v0.4 — early, evolving nightly. Part of the Kivo/Pai open-source line. License: Apache-2.0.
+
+
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Abtmind Protocol — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Structure notes → Sync context → Handoff" /></p>
+<!-- flight-log-visuals:end -->
